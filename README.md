@@ -1,8 +1,6 @@
-# i18n-audit-rust
+# i18n-audit
 
 Rust package/library for auditing translation usage in Rust codebases and comparing usage against translation repositories.
-
-This project mirrors the Laravel package workflow in `i18n-audit-laravel`:
 
 - collect used translation keys from source code
 - identify dynamic/non-literal translation calls
@@ -31,7 +29,22 @@ This project mirrors the Laravel package workflow in `i18n-audit-laravel`:
   - JSON output
   - standalone Tailwind HTML dashboard output
 
-## Install / Build
+## Installation
+
+Install CLI from crates.io:
+
+```bash
+cargo install i18n-audit
+```
+
+Use as a library in `Cargo.toml`:
+
+```toml
+[dependencies]
+i18n-audit = "0.1"
+```
+
+Build from source:
 
 ```bash
 cargo build
