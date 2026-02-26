@@ -1,0 +1,13 @@
+target/
+Cargo.lock
+
+.env
+.env.local
+
+*.log
+*.tmp
+
+var/
+
+i18n-audit-*.json
+i18n-audit-*.html
