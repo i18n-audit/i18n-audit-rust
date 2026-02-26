@@ -1,12 +1,13 @@
 [package]
-name = "i18n-audit-rust"
+name = "i18n-audit"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.74"
 description = "Rust i18n audit library and CLI for scanning translation usage, missing keys, and unused keys"
+repository = "https://github.com/i18n-audit/i18n-audit-rust"
 license = "MIT"
 readme = "README.md"
-keywords = ["i18n", "l10n", "audit", "translation", "rust"]
+keywords = ["i18n", "l10n", "audit", "translation"]
 categories = ["command-line-utilities", "development-tools"]
 
 [lib]
